@@ -1,0 +1,8 @@
+{
+  "target_url": "https://www.e-himart.co.kr/app/search/nativeTotalSearch?dispNo=10014993&query=%EB%85%B8%ED%8A%B8%EB%B6%81&sort=WEIGHT",
+  "maximum_products": 100,
+  "maximum_scrolls": 80,
+  "no_new_product_limit": 4,
+  "scroll_wait_ms": 1800,
+  "headless": true
+}

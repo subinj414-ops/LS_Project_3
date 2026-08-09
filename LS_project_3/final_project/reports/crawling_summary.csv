@@ -1,0 +1,11 @@
+﻿4metric,value
+target_product_count,100
+collected_row_count,100
+unique_product_count,100
+duplicate_product_count,0
+missing_product_id_count,0
+missing_product_name_count,0
+missing_brand_count,0
+missing_display_price_count,0
+missing_benefit_price_count,19
+subscription_product_count,11
